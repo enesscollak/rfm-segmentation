@@ -1,6 +1,9 @@
 
 # RFM Segmentasyon
 
+[![Projeyi İncele](https://img.shields.io/badge/Canlı%20Demo-Tıkla-blue?style=for-the-badge)](https://rfm-segmentation-case.vercel.app/)
+
+
 - 100 satırlık mock RFM datası otomatik üretilir
 - Recency, Frequency, Monetary değerleri normalize edilip skorlanır
 - 5x5 grid üzerinde (x=frequency_score, y=monetary_score) konumlanır
