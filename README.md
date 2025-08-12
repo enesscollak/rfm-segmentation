@@ -1,7 +1,7 @@
 
 # RFM Segmentasyon
 
-[![Projeyi İncele](https://img.shields.io/badge/Canlı%20Demo-Tıkla-blue?style=for-the-badge)](https://rfm-segmentation-case.vercel.app/)
+[![Projeyi İncele](https://img.shields.io/badge/Canlı%20Demo-Tıkla-blue?style=for-the-badge)](https://rfm-analysis.vercel.app/)
 
 
 - 100 satırlık mock RFM datası otomatik üretilir
